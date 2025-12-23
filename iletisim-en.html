@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Muhammet Yusuf</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Get in touch with Muhammet Yusuf Yıldırım. Contact via email, WhatsApp, or social media for web development projects, collaboration, or questions.">
+    <meta name="keywords" content="Muhammet Yusuf Contact, Web Developer Contact, Ankara Developer, Frontend Developer Contact">
+    <meta name="author" content="Muhammet Yusuf Yıldırım">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#050505">
+
+    <!-- Open Graph / Social Media Sharing -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Contact | Muhammet Yusuf">
+    <meta property="og:description" content="You can send a message for your projects or questions.">
+    <meta property="og:url" content="https://muhammetyusuf.com/iletisim-en.html"> <!-- Update with actual URL -->
+    <meta property="og:image" content="fotografim.jpg">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Contact | Muhammet Yusuf">
+    <meta name="twitter:description" content="You can send a message for your projects or questions.">
+
+    <!-- Performance: Preconnect -->
+    <link rel="preconnect" href="https://cdn.tailwindcss.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+
+    <!-- Tailwind CSS (For Development) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: { 
+                        sans: ['Poppins', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace']
+                    },
+                    colors: {
+                        primary: '#39ff14', 
+                        secondary: '#00ccff',
+                        dark: '#050505',
+                        darker: '#0a0a0a',
+                        light: '#f3f4f6',
+                    },
+                    animation: { 
+                        'blob': 'blob 7s infinite',
+                        'bounce-slow': 'bounce 3s infinite',
+                    },
+                    keyframes: {
+                        blob: {
+                            '0%': { transform: 'translate(0px, 0px) scale(1)' },
+                            '33%': { transform: 'translate(30px, -50px) scale(1.1)' },
+                            '66%': { transform: 'translate(-20px, 20px) scale(0.9)' },
+                            '100%': { transform: 'translate(0px, 0px) scale(1)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ContactPage",
+      "name": "Muhammet Yusuf Yıldırım Contact",
+      "description": "Contact Muhammet Yusuf Yıldırım.",
+      "mainEntity": {
+        "@type": "Person",
+        "name": "Muhammet Yusuf Yıldırım",
+        "email": "muhammettyld@gmail.com",
+        "telephone": "+90-551-070-1176",
+        "jobTitle": "Web Developer"
+      }
+    }
+    </script>
+
+    <!-- Theme Control -->
+    <script>
+        if (localStorage.getItem('theme') === 'light' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: light)').matches)) {
+            document.documentElement.classList.remove('dark');
+        } else {
+            document.documentElement.classList.add('dark');
+        }
+    </script>
+
+    <style>
+        .glass-effect { backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #050505; }
+        .dark ::-webkit-scrollbar-track { background: #050505; }
+        :not(.dark) ::-webkit-scrollbar-track { background: #f3f4f6; }
+        ::-webkit-scrollbar-thumb { background: #39ff14; border-radius: 4px; }
+        
+        .chat-enter { transform: scale(0.9); opacity: 0; pointer-events: none; transition: all 0.3s ease-in-out; }
+        .chat-enter-active { transform: scale(1); opacity: 1; pointer-events: auto; }
+        .message-bubble { max-width: 80%; padding: 8px 12px; border-radius: 12px; font-size: 0.9rem; margin-bottom: 8px; animation: popIn 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275); }
+        @keyframes popIn { from { transform: scale(0.5); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+        
+        body, .bg-transition { transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease; }
+    </style>
+</head>
+<body class="bg-light text-gray-900 dark:bg-dark dark:text-white antialiased overflow-x-hidden flex flex-col min-h-screen transition-colors duration-300">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 glass-effect bg-white/80 dark:bg-black/80 border-b border-gray-200 dark:border-primary/20 transition-colors duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex-shrink-0">
+                    <!-- LOGO -->
+                    <a href="index-en.html" class="flex items-center gap-3 group" aria-label="Go to Homepage">
+                        <div class="relative w-10 h-10 flex items-center justify-center bg-darker rounded-lg border border-primary/50 shadow-[0_0_15px_rgba(57,255,20,0.2)] group-hover:shadow-[0_0_25px_rgba(57,255,20,0.5)] group-hover:border-primary transition-all duration-300 transform group-hover:rotate-3">
+                            <span class="text-lg font-bold text-primary font-mono select-none">MY</span>
+                            <div class="absolute -top-1 -right-1 w-2.5 h-2.5 bg-secondary rounded-full animate-pulse border-2 border-darker"></div>
+                        </div>
+                        <div class="flex flex-col">
+                            <span class="text-lg font-bold leading-none bg-clip-text text-transparent bg-gradient-to-r from-primary to-secondary drop-shadow-[0_0_2px_rgba(57,255,20,0.3)]">
+                                Muhammet
+                            </span>
+                            <span class="text-sm font-semibold tracking-widest text-gray-500 dark:text-gray-400 group-hover:text-white transition-colors leading-none">
+                                YUSUF
+                            </span>
+                        </div>
+                    </a>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-center space-x-6">
+                        <a href="index-en.html" class="text-gray-600 hover:text-black dark:text-gray-300 dark:hover:text-white hover:bg-black/5 dark:hover:bg-white/5 px-3 py-2 rounded-md text-sm font-medium transition-all">Home</a>
+                        <a href="hakkimda-en.html" class="text-gray-600 hover:text-black dark:text-gray-300 dark:hover:text-white hover:bg-black/5 dark:hover:bg-white/5 px-3 py-2 rounded-md text-sm font-medium transition-all">About</a>
+                        <a href="egitim-en.html" class="text-gray-600 hover:text-black dark:text-gray-300 dark:hover:text-white hover:bg-black/5 dark:hover:bg-white/5 px-3 py-2 rounded-md text-sm font-medium transition-all">Education</a>
+                        <a href="iletisim-en.html" class="text-primary font-bold px-3 py-2 rounded-md text-sm drop-shadow-[0_0_5px_rgba(57,255,20,0.5)]" aria-current="page">Contact</a>
+                        
+                        <a href="iletisim.html" class="px-2 py-1 border border-primary text-primary rounded-full text-xs font-bold hover:bg-primary hover:text-black transition-all" aria-label="Switch to Turkish">TR</a>
+                        
+                        <button id="theme-toggle" class="w-8 h-8 rounded-full bg-gray-200 dark:bg-gray-800 flex items-center justify-center text-yellow-500 dark:text-gray-300 hover:scale-110 transition-transform" aria-label="Toggle Theme">
+                            <i class="fas fa-sun block dark:hidden"></i>
+                            <i class="fas fa-moon hidden dark:block"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="-mr-2 flex md:hidden">
+                    <button type="button" onclick="toggleMobileMenu()" class="inline-flex items-center justify-center p-2 rounded-md text-gray-600 dark:text-gray-400 hover:text-black dark:hover:text-white" aria-label="Open Menu">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="md:hidden hidden bg-white/95 dark:bg-dark/95 backdrop-blur-xl border-b border-gray-200 dark:border-gray-800" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="index-en.html" class="text-gray-600 dark:text-gray-300 block px-3 py-2 rounded-md text-base font-medium">Home</a>
+                <a href="hakkimda-en.html" class="text-gray-600 dark:text-gray-300 block px-3 py-2 rounded-md text-base font-medium">About</a>
+                <a href="egitim-en.html" class="text-gray-600 dark:text-gray-300 block px-3 py-2 rounded-md text-base font-medium">Education</a>
+                <a href="iletisim-en.html" class="text-primary font-bold block px-3 py-2 rounded-md text-base">Contact</a>
+                <div class="flex items-center gap-4 px-3 py-2 border-t border-gray-200 dark:border-gray-700 mt-2">
+                    <a href="iletisim.html" class="text-sm font-bold text-gray-600 dark:text-gray-300">Türkçe</a>
+                    <button id="mobile-theme-toggle" class="flex items-center gap-2 text-sm font-bold text-gray-600 dark:text-gray-300" aria-label="Toggle Theme">
+                        <span class="dark:hidden"><i class="fas fa-sun text-yellow-500"></i> Light</span>
+                        <span class="hidden dark:block"><i class="fas fa-moon"></i> Dark</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="min-h-screen flex flex-col justify-center pt-24 pb-12 relative overflow-hidden transition-colors duration-300 bg-light dark:bg-dark">
+        <!-- Background Effects -->
+        <div class="absolute inset-0 z-[-1] overflow-hidden pointer-events-none">
+            <div class="absolute top-0 left-1/4 w-96 h-96 bg-primary/10 rounded-full filter blur-3xl opacity-30 animate-blob"></div>
+            <div class="absolute top-0 right-1/4 w-96 h-96 bg-secondary/10 rounded-full filter blur-3xl opacity-30 animate-blob animation-delay-2000"></div>
+        </div>
+
+        <div class="max-w-6xl mx-auto px-4 w-full relative z-10">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-5xl font-bold text-gray-900 dark:text-white inline-block relative group">
+                    <span class="bg-clip-text text-transparent bg-gradient-to-r from-secondary to-primary">Contact Me</span>
+                    <div class="absolute -bottom-2 left-0 w-full h-1 bg-gradient-to-r from-secondary to-primary rounded-full shadow-[0_0_10px_rgba(57,255,20,0.5)]"></div>
+                </h2>
+                <p class="mt-4 text-gray-600 dark:text-gray-400">You can send a message for your projects or questions.</p>
+            </div>
+
+            <div class="bg-white/80 dark:bg-gray-900/50 p-8 rounded-2xl border border-gray-200 dark:border-white/10 backdrop-blur-xl shadow-2xl relative transition-colors duration-300">
+                <!-- Background Glow -->
+                <div class="absolute -inset-0.5 bg-gradient-to-r from-primary to-secondary rounded-2xl blur opacity-0 dark:opacity-20 -z-10 transition-opacity duration-300"></div>
+                
+                <!-- Form and Contact Info -->
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                    <!-- Left: Form (Demo Mode) -->
+                    <form class="space-y-6" onsubmit="event.preventDefault(); alert('Your message has been sent successfully! (Demo)');">
+                        <h3 class="text-gray-900 dark:text-white font-semibold text-lg mb-4 border-b border-gray-200 dark:border-white/10 pb-2">Send a Message</h3>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 dark:text-gray-400 mb-2">Full Name</label>
+                                <input type="text" class="w-full bg-gray-50 dark:bg-black/50 border border-gray-300 dark:border-white/10 rounded-lg px-4 py-3 text-gray-900 dark:text-white focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all placeholder-gray-400 dark:placeholder-gray-600" placeholder="Name Surname">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 dark:text-gray-400 mb-2">Email Address</label>
+                                <input type="email" class="w-full bg-gray-50 dark:bg-black/50 border border-gray-300 dark:border-white/10 rounded-lg px-4 py-3 text-gray-900 dark:text-white focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all placeholder-gray-400 dark:placeholder-gray-600" placeholder="example@email.com">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 dark:text-gray-400 mb-2">Your Message</label>
+                            <textarea rows="4" class="w-full bg-gray-50 dark:bg-black/50 border border-gray-300 dark:border-white/10 rounded-lg px-4 py-3 text-gray-900 dark:text-white focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all placeholder-gray-400 dark:placeholder-gray-600" placeholder="Type your message here..."></textarea>
+                        </div>
+                        <button type="submit" class="w-full py-4 rounded-lg bg-gradient-to-r from-primary to-secondary text-black font-bold shadow-[0_0_20px_rgba(57,255,20,0.4)] hover:shadow-[0_0_30px_rgba(57,255,20,0.6)] transform hover:-translate-y-1 transition-all duration-300" aria-label="Send Message">
+                            Send Message
+                        </button>
+                    </form>
+
+                    <!-- Right: Contact Info & Social -->
+                    <div class="space-y-8">
+                         <!-- Contact Info -->
+                        <div>
+                            <h3 class="text-gray-900 dark:text-white font-semibold text-lg mb-4 border-b border-gray-200 dark:border-white/10 pb-2">Quick Contact</h3>
+                            <div class="space-y-4">
+                                <!-- Mail Card -->
+                                <a href="mailto:muhammettyld@gmail.com" class="flex items-center gap-4 bg-gray-50 dark:bg-black/30 p-4 rounded-xl border border-gray-200 dark:border-white/5 hover:border-primary/50 hover:bg-primary/5 transition-all group shadow-sm dark:shadow-none" aria-label="Send Email">
+                                    <div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+                                        <i class="fas fa-envelope text-xl"></i>
+                                    </div>
+                                    <div>
+                                        <p class="text-sm text-gray-500 dark:text-gray-400">Email</p>
+                                        <p class="text-gray-900 dark:text-white font-medium">muhammettyld@gmail.com</p>
+                                    </div>
+                                </a>
+
+                                <!-- WhatsApp Card -->
+                                <a href="https://wa.me/905510701176" target="_blank" class="flex items-center gap-4 bg-gray-50 dark:bg-black/30 p-4 rounded-xl border border-gray-200 dark:border-white/5 hover:border-green-500/50 hover:bg-green-500/5 transition-all group shadow-sm dark:shadow-none" aria-label="Send Message via WhatsApp">
+                                    <div class="w-12 h-12 rounded-full bg-green-500/10 flex items-center justify-center text-green-500 group-hover:scale-110 transition-transform">
+                                        <i class="fab fa-whatsapp text-2xl"></i>
+                                    </div>
+                                    <div>
+                                        <p class="text-sm text-gray-500 dark:text-gray-400">WhatsApp</p>
+                                        <p class="text-gray-900 dark:text-white font-medium">+90 551 070 11 76</p>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+
+                         <!-- Social Media -->
+                         <div>
+                            <h3 class="text-gray-900 dark:text-white font-semibold text-lg mb-4 border-b border-gray-200 dark:border-white/10 pb-2">Social Media</h3>
+                            <div class="flex gap-4">
+                                <a href="https://github.com/muhammetysfyldrm-oss" target="_blank" class="w-12 h-12 rounded-xl bg-gray-50 dark:bg-black/30 border border-gray-200 dark:border-white/5 flex items-center justify-center text-gray-600 dark:text-gray-400 hover:bg-primary hover:text-black hover:border-transparent transition-all shadow-sm dark:shadow-none" aria-label="GitHub">
+                                    <i class="fab fa-github text-xl"></i>
+                                </a>
+                                <!-- LinkedIn Link Empty -->
+                                <a href="#" target="_blank" class="w-12 h-12 rounded-xl bg-gray-50 dark:bg-black/30 border border-gray-200 dark:border-white/5 flex items-center justify-center text-gray-600 dark:text-gray-400 hover:bg-secondary hover:text-black hover:border-transparent transition-all shadow-sm dark:shadow-none" aria-label="LinkedIn">
+                                    <i class="fab fa-linkedin-in text-xl"></i>
+                                </a>
+                                <a href="https://www.instagram.com/mamiiyldrm06" target="_blank" class="w-12 h-12 rounded-xl bg-gray-50 dark:bg-black/30 border border-gray-200 dark:border-white/5 flex items-center justify-center text-gray-600 dark:text-gray-400 hover:bg-pink-500 hover:text-white hover:border-transparent transition-all shadow-sm dark:shadow-none" aria-label="Instagram">
+                                    <i class="fab fa-instagram text-xl"></i>
+                                </a>
+                                <a href="https://x.com/randomx1x2" target="_blank" class="w-12 h-12 rounded-xl bg-gray-50 dark:bg-black/30 border border-gray-200 dark:border-white/5 flex items-center justify-center text-gray-600 dark:text-gray-400 hover:bg-white hover:text-black hover:border-transparent transition-all shadow-sm dark:shadow-none" aria-label="Twitter/X">
+                                    <svg class="w-5 h-5 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path d="M389.2 48h70.6L305.6 224.2 487 464H345L233.7 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L272.9 180.9 389.2 48zM364.4 421.8h39.1L151.1 88h-42L364.4 421.8z"/></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Locations -->
+                <div class="mt-12 pt-8 border-t border-gray-200 dark:border-white/10">
+                    <h3 class="text-gray-900 dark:text-white font-semibold text-lg mb-6 text-center">My Locations</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        
+                        <!-- Sinop Address -->
+                        <div class="space-y-4">
+                            <div class="flex items-start gap-3">
+                                <i class="fas fa-map-marker-alt mt-1 text-primary"></i>
+                                <div>
+                                    <h4 class="text-primary font-bold">Sinop Address</h4>
+                                    <p class="text-gray-600 dark:text-gray-400 text-sm">Pazarcık Village, Çetinkaya St, Mücavir Locality No:1, Ayancık/Sinop (KYK Male Student Dormitory)</p>
+                                </div>
+                            </div>
+                            <!-- Map (Sinop) -->
+                            <div class="w-full h-64 bg-gray-200 dark:bg-gray-800 rounded-xl overflow-hidden border border-gray-300 dark:border-white/10 shadow-lg">
+                                <iframe 
+                                    src="https://maps.google.com/maps?q=Ayancık+KYK+Erkek+Öğrenci+Yurdu&hl=en&z=15&output=embed" 
+                                    width="100%" 
+                                    height="100%" 
+                                    style="border:0;" 
+                                    allowfullscreen="" 
+                                    loading="lazy">
+                                </iframe>
+                            </div>
+                        </div>
+
+                        <!-- Ankara Address -->
+                        <div class="space-y-4">
+                            <div class="flex items-start gap-3">
+                                <i class="fas fa-map-marker-alt mt-1 text-secondary"></i>
+                                <div>
+                                    <h4 class="text-secondary font-bold">Ankara Address</h4>
+                                    <p class="text-gray-600 dark:text-gray-400 text-sm">Cumhuriyet District, Battalgazi St. 132/12, Polatlı/Ankara</p>
+                                </div>
+                            </div>
+                            <!-- Map (Ankara) -->
+                            <div class="w-full h-64 bg-gray-200 dark:bg-gray-800 rounded-xl overflow-hidden border border-gray-300 dark:border-white/10 shadow-lg">
+                                <iframe 
+                                    src="https://maps.google.com/maps?q=Cumhuriyet+Mah.+Battalgazi+Cd.+No:132+Polatlı+Ankara&hl=en&z=16&output=embed" 
+                                    width="100%" 
+                                    height="100%" 
+                                    style="border:0;" 
+                                    allowfullscreen="" 
+                                    loading="lazy">
+                                </iframe>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white/80 dark:bg-black/90 backdrop-blur-md border-t border-gray-200 dark:border-primary/20 mt-auto w-full relative z-40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- About -->
+                <div class="space-y-4">
+                    <div class="flex items-center gap-2">
+                        <span class="text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-primary to-secondary">Muhammet Yusuf</span>
+                    </div>
+                    <p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed">
+                        I am a developer who designs user-friendly and aesthetic digital experiences with modern web technologies. I aim to produce innovative solutions in my projects.
+                    </p>
+                    <div class="flex space-x-4 pt-2">
+                        <a href="https://github.com/muhammetysfyldrm-oss" class="text-gray-500 hover:text-primary transition-colors" aria-label="Github"><i class="fab fa-github text-xl"></i></a>
+                        <!-- LinkedIn Empty -->
+                        <a href="#" class="text-gray-500 hover:text-secondary transition-colors" aria-label="LinkedIn"><i class="fab fa-linkedin text-xl"></i></a>
+                        <a href="https://www.instagram.com/mamiiyldrm06" class="text-gray-500 hover:text-pink-500 transition-colors" aria-label="Instagram"><i class="fab fa-instagram text-xl"></i></a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-lg font-semibold text-gray-900 dark:text-white mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index-en.html" class="text-gray-600 dark:text-gray-400 hover:text-primary dark:hover:text-primary transition-colors text-sm">Home</a></li>
+                        <li><a href="hakkimda-en.html" class="text-gray-600 dark:text-gray-400 hover:text-primary dark:hover:text-primary transition-colors text-sm">About</a></li>
+                        <li><a href="egitim-en.html" class="text-gray-600 dark:text-gray-400 hover:text-primary dark:hover:text-primary transition-colors text-sm">Education</a></li>
+                        <li><a href="iletisim-en.html" class="text-gray-600 dark:text-gray-400 hover:text-primary dark:hover:text-primary transition-colors text-sm">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div>
+                    <h4 class="text-lg font-semibold text-gray-900 dark:text-white mb-4">Contact</h4>
+                    <ul class="space-y-3">
+                        <li class="flex items-start gap-3 text-gray-600 dark:text-gray-400 text-sm">
+                            <i class="fas fa-map-marker-alt mt-1 text-primary"></i>
+                            <span>Ankara, Turkey</span>
+                        </li>
+                        <li class="flex items-center gap-3 text-gray-600 dark:text-gray-400 text-sm">
+                            <i class="fas fa-envelope text-primary"></i>
+                            <a href="mailto:muhammettyld@gmail.com" class="hover:text-white transition-colors">muhammettyld@gmail.com</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="border-t border-gray-200 dark:border-white/10 mt-10 pt-6 text-center">
+                <p class="text-sm text-gray-500 dark:text-gray-500">
+                    &copy; <span id="footer-year"></span> Muhammet Yusuf Yıldırım. All Rights Reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Chatbox -->
+    <div class="fixed bottom-6 right-6 z-50">
+        <button id="chat-toggle-btn" class="w-16 h-16 rounded-full bg-primary text-dark flex items-center justify-center shadow-[0_0_20px_rgba(57,255,20,0.6)] hover:scale-110 hover:shadow-[0_0_30px_rgba(57,255,20,0.8)] transition-all duration-300 animate-bounce-slow relative group" aria-label="Open Chat">
+            <i class="fas fa-comment-dots text-3xl"></i>
+            <span class="absolute top-0 right-0 w-4 h-4 bg-red-500 rounded-full border-2 border-dark animate-pulse"></span>
+        </button>
+    </div>
+
+    <!-- Chat Window -->
+    <div id="chat-window" class="fixed bottom-24 right-6 w-[90vw] md:w-80 h-96 bg-white/95 dark:bg-dark/95 backdrop-blur-xl border border-gray-200 dark:border-primary/30 rounded-2xl shadow-2xl z-50 flex flex-col chat-enter origin-bottom-right transition-colors duration-300">
+        <div class="h-14 bg-gradient-to-r from-primary/10 to-secondary/10 dark:from-primary/20 dark:to-secondary/20 border-b border-gray-200 dark:border-primary/20 flex items-center justify-between px-4 rounded-t-2xl">
+            <div class="flex items-center space-x-3">
+                <div class="w-8 h-8 rounded-full bg-primary/20 border border-primary/50 flex items-center justify-center">
+                    <i class="fas fa-robot text-primary text-sm"></i>
+                </div>
+                <div>
+                    <h3 class="text-sm font-bold text-gray-900 dark:text-white">Muhammet Yusuf</h3>
+                    <p class="text-[10px] text-primary flex items-center gap-1"><span class="w-1.5 h-1.5 bg-primary rounded-full animate-pulse"></span> Online</p>
+                </div>
+            </div>
+            <button id="chat-close-btn" class="text-gray-500 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors" aria-label="Close Chat">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div id="chat-messages" class="flex-1 p-4 overflow-y-auto space-y-4">
+            <div class="flex justify-start">
+                <div class="message-bubble bg-gray-100 text-gray-800 dark:bg-gray-800 dark:text-gray-200 border border-gray-200 dark:border-gray-700">
+                    Hello! 👋 I'm Muhammet Yusuf's assistant. I can answer questions about my contact details!
+                </div>
+            </div>
+        </div>
+        <div class="p-3 border-t border-gray-200 dark:border-primary/20 bg-gray-50 dark:bg-black/20 rounded-b-2xl">
+            <div class="flex items-center gap-2">
+                <input type="text" id="chat-input" placeholder="Type a message..." class="w-full bg-white dark:bg-gray-900/50 border border-gray-300 dark:border-gray-700 text-gray-900 dark:text-white text-sm rounded-full px-4 py-2 focus:outline-none focus:border-primary/50 focus:shadow-[0_0_10px_rgba(57,255,20,0.2)] transition-all">
+                <button id="chat-send-btn" class="w-9 h-9 rounded-full bg-primary text-dark flex items-center justify-center hover:bg-white transition-colors" aria-label="Send">
+                    <i class="fas fa-paper-plane text-sm"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Footer Year Update
+        const footerYear = document.getElementById('footer-year');
+        if(footerYear) footerYear.textContent = new Date().getFullYear();
+
+        function toggleMobileMenu() {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        }
+
+        // Age Calculation Function
+        function calculateAge(birthDate) {
+            const birth = new Date(birthDate);
+            const today = new Date();
+            let age = today.getFullYear() - birth.getFullYear();
+            const m = today.getMonth() - birth.getMonth();
+            if (m < 0 || (m === 0 && today.getDate() < birth.getDate())) {
+                age--;
+            }
+            return age;
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const chatToggleBtn = document.getElementById('chat-toggle-btn');
+            const chatCloseBtn = document.getElementById('chat-close-btn');
+            const chatWindow = document.getElementById('chat-window');
+            const chatInput = document.getElementById('chat-input');
+            const chatSendBtn = document.getElementById('chat-send-btn');
+            const chatMessages = document.getElementById('chat-messages');
+            
+            // Theme Toggle
+            const themeToggleBtn = document.getElementById('theme-toggle');
+            const mobileThemeToggleBtn = document.getElementById('mobile-theme-toggle');
+            const htmlElement = document.documentElement;
+
+            function toggleTheme() {
+                if (htmlElement.classList.contains('dark')) {
+                    htmlElement.classList.remove('dark');
+                    localStorage.setItem('theme', 'light');
+                } else {
+                    htmlElement.classList.add('dark');
+                    localStorage.setItem('theme', 'dark');
+                }
+            }
+            themeToggleBtn.addEventListener('click', toggleTheme);
+            if(mobileThemeToggleBtn) mobileThemeToggleBtn.addEventListener('click', toggleTheme);
+
+            // Personal Info (For Chatbox)
+            const myInfo = {
+                birthDate: '2007-12-28',
+                city: 'Ankara', 
+                skills: 'HTML, CSS, JavaScript and Python',
+                english: 'Intermediate',
+                goal: 'Game Developer',
+                status: 'I am currently looking for an internship and focusing on my studies.',
+                projects: 'I don\'t have a published project yet, but I have great ideas in mind!'
+            };
+            const currentAge = calculateAge(myInfo.birthDate);
+
+            function toggleChat() {
+                chatWindow.classList.toggle('chat-enter');
+                chatWindow.classList.toggle('chat-enter-active');
+            }
+            chatToggleBtn.addEventListener('click', toggleChat);
+            chatCloseBtn.addEventListener('click', toggleChat);
+
+            function getBotResponse(input) {
+                input = input.toLowerCase();
+                if (input.includes('hello') || input.includes('hi')) return "Hello! Welcome, how can I help you?";
+                else if (input.includes('contact')) return "You can reach me via the contact page.";
+                else if (input.includes('age') || input.includes('old') || input.includes('birth')) return `I was born on December 28, 2007, in ${myInfo.city}. I am currently ${currentAge} years old.`;
+                else if (input.includes('from') || input.includes('live')) return `I am from ${myInfo.city}.`;
+                else if (input.includes('language') || input.includes('know') || input.includes('tech')) return `Languages I know: ${myInfo.skills}.`;
+                else if (input.includes('goal') || input.includes('target')) return `My future goal is to become a ${myInfo.goal}. 🎮`;
+                else if (input.includes('job') || input.includes('intern')) return myInfo.status;
+                else if (input.includes('english')) return `My English level: ${myInfo.english}.`;
+                else if (input.includes('project')) return myInfo.projects;
+                else return "I didn't quite catch that, but you can ask me about my goals or skills! 😊";
+            }
+
+            function sendMessage() {
+                const message = chatInput.value.trim();
+                if (message === "") return;
+                addMessage(message, 'user');
+                chatInput.value = '';
+                setTimeout(() => {
+                    const response = getBotResponse(message);
+                    addMessage(response, 'bot');
+                }, 1000);
+            }
+
+            function addMessage(text, sender) {
+                const div = document.createElement('div');
+                div.className = `flex ${sender === 'user' ? 'justify-end' : 'justify-start'}`;
+                const bubble = document.createElement('div');
+                bubble.className = `message-bubble ${sender === 'user' ? 'bg-primary/20 text-primary border border-primary/30 rounded-br-none' : 'bg-gray-100 dark:bg-gray-800 text-gray-800 dark:text-gray-200 border border-gray-200 dark:border-gray-700 rounded-bl-none'}`;
+                bubble.innerText = text;
+                div.appendChild(bubble);
+                chatMessages.appendChild(div);
+                chatMessages.scrollTop = chatMessages.scrollHeight;
+            }
+
+            chatSendBtn.addEventListener('click', sendMessage);
+            chatInput.addEventListener('keypress', (e) => { if (e.key === 'Enter') sendMessage(); });
+        });
+    </script>
+</body>
+</html>

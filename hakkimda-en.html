@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Muhammet Yusuf</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Who is Muhammet Yusuf Yıldırım? My journey as a software student and web developer, past sector experiences (Pastry, Electrical, Design), and skills.">
+    <meta name="keywords" content="Muhammet Yusuf, About Me, Biography, Web Developer, Software, Resume, Ankara, Frontend Developer">
+    <meta name="author" content="Muhammet Yusuf Yıldırım">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#050505">
+
+    <!-- Open Graph / Social Media Sharing -->
+    <meta property="og:type" content="profile">
+    <meta property="og:title" content="About | Muhammet Yusuf">
+    <meta property="og:description" content="Coding the digital world of the future. My software journey and versatile experiences.">
+    <meta property="og:url" content="https://muhammetyusuf.com/hakkimda-en.html"> <!-- Update with actual URL -->
+    <meta property="og:image" content="hakkimda.jpg">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="About | Muhammet Yusuf">
+    <meta name="twitter:description" content="My software journey and past experiences.">
+
+    <!-- Performance: Preconnect -->
+    <link rel="preconnect" href="https://cdn.tailwindcss.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+
+    <!-- Tailwind CSS (For Development) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: { 
+                        sans: ['Poppins', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace']
+                    },
+                    colors: {
+                        primary: '#39ff14', 
+                        secondary: '#00ccff',
+                        dark: '#050505',
+                        darker: '#0a0a0a',
+                        light: '#f3f4f6',
+                    },
+                    animation: { 
+                        'blob': 'blob 7s infinite',
+                        'bounce-slow': 'bounce 3s infinite',
+                    },
+                    keyframes: {
+                        blob: {
+                            '0%': { transform: 'translate(0px, 0px) scale(1)' },
+                            '33%': { transform: 'translate(30px, -50px) scale(1.1)' },
+                            '66%': { transform: 'translate(-20px, 20px) scale(0.9)' },
+                            '100%': { transform: 'translate(0px, 0px) scale(1)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfilePage",
+      "mainEntity": {
+        "@type": "Person",
+        "name": "Muhammet Yusuf Yıldırım",
+        "jobTitle": "Web Developer",
+        "description": "Sinop University Internet and Network Technologies student, modern web technologies developer.",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Ankara",
+            "addressCountry": "TR"
+        },
+        "knowsAbout": ["Web Development", "HTML", "CSS", "JavaScript", "Python"]
+      }
+    }
+    </script>
+
+    <!-- Theme Control -->
+    <script>
+        if (localStorage.getItem('theme') === 'light' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: light)').matches)) {
+            document.documentElement.classList.remove('dark');
+        } else {
+            document.documentElement.classList.add('dark');
+        }
+    </script>
+
+    <style>
+        .glass-effect { backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #050505; }
+        .dark ::-webkit-scrollbar-track { background: #050505; }
+        :not(.dark) ::-webkit-scrollbar-track { background: #f3f4f6; }
+        ::-webkit-scrollbar-thumb { background: #39ff14; border-radius: 4px; }
+        
+        .chat-enter { transform: scale(0.9); opacity: 0; pointer-events: none; transition: all 0.3s ease-in-out; }
+        .chat-enter-active { transform: scale(1); opacity: 1; pointer-events: auto; }
+        .message-bubble { max-width: 80%; padding: 8px 12px; border-radius: 12px; font-size: 0.9rem; margin-bottom: 8px; animation: popIn 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275); }
+        @keyframes popIn { from { transform: scale(0.5); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+        
+        body, .bg-transition { transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease; }
+    </style>
+</head>
+<body class="bg-light text-gray-900 dark:bg-dark dark:text-white antialiased overflow-x-hidden flex flex-col min-h-screen transition-colors duration-300">
+    
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 glass-effect bg-white/80 dark:bg-black/80 border-b border-gray-200 dark:border-primary/20 transition-colors duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex-shrink-0">
+                    <!-- LOGO -->
+                    <a href="index-en.html" class="flex items-center gap-3 group" aria-label="Go to Homepage">
+                        <div class="relative w-10 h-10 flex items-center justify-center bg-darker rounded-lg border border-primary/50 shadow-[0_0_15px_rgba(57,255,20,0.2)] group-hover:shadow-[0_0_25px_rgba(57,255,20,0.5)] group-hover:border-primary transition-all duration-300 transform group-hover:rotate-3">
+                            <span class="text-lg font-bold text-primary font-mono select-none">MY</span>
+                            <div class="absolute -top-1 -right-1 w-2.5 h-2.5 bg-secondary rounded-full animate-pulse border-2 border-darker"></div>
+                        </div>
+                        <div class="flex flex-col">
+                            <span class="text-lg font-bold leading-none bg-clip-text text-transparent bg-gradient-to-r from-primary to-secondary drop-shadow-[0_0_2px_rgba(57,255,20,0.3)]">
+                                Muhammet
+                            </span>
+                            <span class="text-sm font-semibold tracking-widest text-gray-500 dark:text-gray-400 group-hover:text-white transition-colors leading-none">
+                                YUSUF
+                            </span>
+                        </div>
+                    </a>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-center space-x-6">
+                        <a href="index-en.html" class="text-gray-600 hover:text-black dark:text-gray-300 dark:hover:text-white hover:bg-black/5 dark:hover:bg-white/5 px-3 py-2 rounded-md text-sm font-medium transition-all">Home</a>
+                        <a href="hakkimda-en.html" class="text-primary font-bold px-3 py-2 rounded-md text-sm drop-shadow-[0_0_5px_rgba(57,255,20,0.5)]" aria-current="page">About</a>
+                        <a href="egitim-en.html" class="text-gray-600 hover:text-black dark:text-gray-300 dark:hover:text-white hover:bg-black/5 dark:hover:bg-white/5 px-3 py-2 rounded-md text-sm font-medium transition-all">Education</a>
+                        <a href="iletisim-en.html" class="text-gray-600 hover:text-black dark:text-gray-300 dark:hover:text-white hover:bg-black/5 dark:hover:bg-white/5 px-3 py-2 rounded-md text-sm font-medium transition-all">Contact</a>
+                        
+                        <!-- Lang Button -->
+                        <a href="hakkimda.html" class="px-2 py-1 border border-primary text-primary rounded-full text-xs font-bold hover:bg-primary hover:text-black transition-all" aria-label="Switch to Turkish">TR</a>
+                        
+                        <!-- Theme Button -->
+                        <button id="theme-toggle" class="w-8 h-8 rounded-full bg-gray-200 dark:bg-gray-800 flex items-center justify-center text-yellow-500 dark:text-gray-300 hover:scale-110 transition-transform" aria-label="Toggle Theme">
+                            <i class="fas fa-sun block dark:hidden"></i>
+                            <i class="fas fa-moon hidden dark:block"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="-mr-2 flex md:hidden">
+                    <button type="button" onclick="toggleMobileMenu()" class="inline-flex items-center justify-center p-2 rounded-md text-gray-600 dark:text-gray-400 hover:text-black dark:hover:text-white" aria-label="Open Menu">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="md:hidden hidden bg-white/95 dark:bg-dark/95 backdrop-blur-xl border-b border-gray-200 dark:border-gray-800" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="index-en.html" class="text-gray-600 dark:text-gray-300 block px-3 py-2 rounded-md text-base font-medium">Home</a>
+                <a href="hakkimda-en.html" class="text-primary font-bold block px-3 py-2 rounded-md text-base" aria-current="page">About</a>
+                <a href="egitim-en.html" class="text-gray-600 dark:text-gray-300 block px-3 py-2 rounded-md text-base font-medium">Education</a>
+                <a href="iletisim-en.html" class="text-gray-600 dark:text-gray-300 block px-3 py-2 rounded-md text-base font-medium">Contact</a>
+                <div class="flex items-center gap-4 px-3 py-2 border-t border-gray-200 dark:border-gray-700 mt-2">
+                    <a href="hakkimda.html" class="text-sm font-bold text-gray-600 dark:text-gray-300">Türkçe</a>
+                    <button id="mobile-theme-toggle" class="flex items-center gap-2 text-sm font-bold text-gray-600 dark:text-gray-300" aria-label="Toggle Theme">
+                        <span class="dark:hidden"><i class="fas fa-sun text-yellow-500"></i> Light</span>
+                        <span class="hidden dark:block"><i class="fas fa-moon"></i> Dark</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Content Section -->
+    <section class="flex-grow min-h-screen flex items-center justify-center pt-24 pb-12 relative overflow-hidden">
+        <!-- Background Decor -->
+        <div class="absolute top-20 right-20 w-72 h-72 bg-primary/10 rounded-full blur-3xl opacity-20 animate-blob"></div>
+        <div class="absolute bottom-20 left-20 w-72 h-72 bg-secondary/10 rounded-full blur-3xl opacity-20 animate-blob"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full relative z-10">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-5xl font-bold text-gray-900 dark:text-white inline-block relative group">
+                    <span class="bg-clip-text text-transparent bg-gradient-to-r from-primary to-secondary">About Me</span>
+                    <div class="absolute -bottom-2 left-0 w-full h-1 bg-gradient-to-r from-primary to-secondary rounded-full shadow-[0_0_10px_rgba(57,255,20,0.5)] transform scale-x-100"></div>
+                </h2>
+            </div>
+
+            <div class="flex flex-col md:flex-row gap-12 items-start">
+                 
+                 <!-- LEFT: Profile, Interests, Hobbies -->
+                 <div class="w-full md:w-5/12 space-y-6">
+                    
+                    <!-- Profile Card -->
+                    <div class="relative group">
+                        <div class="absolute -inset-1 bg-gradient-to-r from-primary to-secondary rounded-2xl blur opacity-0 dark:opacity-20 group-hover:opacity-50 transition duration-500"></div>
+                        <div class="relative bg-white/80 dark:bg-gray-900/90 p-6 rounded-2xl border border-gray-200 dark:border-white/10 shadow-2xl backdrop-blur-xl transition-colors duration-300">
+                             <div class="aspect-square rounded-xl overflow-hidden mb-6 bg-gray-200 dark:bg-gray-800 border border-gray-300 dark:border-white/5 flex items-center justify-center relative">
+                                <!-- CLS Optimization: added width and height -->
+                                <img src="hakkimda.jpg" alt="Muhammet Yusuf" width="400" height="400" loading="lazy" class="w-full h-full object-cover">
+                             </div>
+                             <div class="space-y-4">
+                                <div class="flex justify-between items-center border-b border-gray-200 dark:border-gray-800 pb-2">
+                                     <span class="text-gray-500 dark:text-gray-400"><i class="fas fa-user mr-2 text-primary"></i>Name</span>
+                                     <span class="text-gray-900 dark:text-white font-medium text-sm md:text-base">Muhammet Yusuf Yıldırım</span>
+                                </div>
+                                 <div class="flex justify-between items-center border-b border-gray-200 dark:border-gray-800 pb-2">
+                                     <span class="text-gray-500 dark:text-gray-400"><i class="fas fa-graduation-cap mr-2 text-secondary"></i>Dept</span>
+                                     <span class="text-gray-900 dark:text-white font-medium text-right text-sm md:text-base">Software / Accounting</span>
+                                </div>
+                                 <div class="flex justify-between items-center">
+                                     <span class="text-gray-500 dark:text-gray-400"><i class="fas fa-map-marker-alt mr-2 text-pink-500"></i>Location</span>
+                                     <span class="text-gray-900 dark:text-white font-medium text-right text-sm md:text-base">Ankara, Turkey</span>
+                                </div>
+                             </div>
+                        </div>
+                    </div>
+
+                    <!-- Interests -->
+                    <div class="bg-white/80 dark:bg-gray-900/90 p-6 rounded-2xl border border-gray-200 dark:border-white/10 shadow-lg backdrop-blur-xl">
+                        <h4 class="text-sm font-semibold text-gray-500 dark:text-gray-300 mb-3 uppercase tracking-wider">Interests</h4>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 rounded-full border border-primary/30 bg-primary/5 text-primary text-xs font-medium">#WebDevelopment</span>
+                            <span class="px-3 py-1 rounded-full border border-secondary/30 bg-secondary/5 text-secondary text-xs font-medium">#NetworkTech</span>
+                            <span class="px-3 py-1 rounded-full border border-pink-500/30 bg-pink-500/5 text-pink-400 text-xs font-medium">#Software</span>
+                            <span class="px-3 py-1 rounded-full border border-yellow-400/30 bg-yellow-400/5 text-yellow-400 text-xs font-medium">#Technology</span>
+                        </div>
+                    </div>
+
+                    <!-- Hobbies -->
+                    <div class="bg-white/80 dark:bg-gray-900/90 p-6 rounded-2xl border border-gray-200 dark:border-white/10 shadow-lg backdrop-blur-xl">
+                        <h4 class="text-sm font-semibold text-gray-500 dark:text-gray-300 mb-3 uppercase tracking-wider">Hobbies</h4>
+                        <div class="space-y-3">
+                            <div class="flex items-center gap-3 text-gray-700 dark:text-gray-300 text-sm font-medium">
+                                <div class="w-8 h-8 rounded-lg bg-gray-100 dark:bg-gray-800 flex items-center justify-center text-primary"><i class="fas fa-gamepad"></i></div>
+                                <span>Computer Games</span>
+                            </div>
+                            <div class="flex items-center gap-3 text-gray-700 dark:text-gray-300 text-sm font-medium">
+                                <div class="w-8 h-8 rounded-lg bg-gray-100 dark:bg-gray-800 flex items-center justify-center text-secondary"><i class="fas fa-volleyball-ball"></i></div>
+                                <span>Volleyball</span>
+                            </div>
+                            <div class="flex items-center gap-3 text-gray-700 dark:text-gray-300 text-sm font-medium">
+                                <div class="w-8 h-8 rounded-lg bg-gray-100 dark:bg-gray-800 flex items-center justify-center text-pink-500"><i class="fas fa-chess-knight"></i></div>
+                                <span>Chess</span>
+                            </div>
+                        </div>
+                    </div>
+
+                 </div>
+
+                 <!-- RIGHT: Biography and Experience Cards -->
+                 <div class="w-full md:w-7/12 space-y-8">
+                    <!-- Biography -->
+                    <div>
+                        <h3 class="text-2xl font-bold text-gray-900 dark:text-white mb-4">
+                            Coding the <span class="text-primary drop-shadow-[0_0_10px_rgba(57,255,20,0.5)]">Digital World of the Future</span>
+                        </h3>
+                        <div class="text-gray-600 dark:text-gray-400 leading-relaxed space-y-4">
+                            <p>Greetings, I'm Muhammet Yusuf. Although I received accounting and finance education during my high school years, my curiosity for technology always pulled me towards computers. I am currently studying Internet and Network Technologies at Sinop University and I am determined to advance in this field.</p>
+                            <p>Writing code, discovering new systems, and creating something in the digital world is more than just school for me; it's a passion. I am educating myself in web development and also diving deep into network technologies.</p>
+                        </div>
+                    </div>
+
+                    <!-- Sectoral Experiences -->
+                    <div>
+                        <h4 class="text-sm font-semibold text-gray-500 dark:text-gray-300 mb-4 uppercase tracking-wider flex items-center gap-2">
+                            <i class="fas fa-briefcase text-primary"></i> Sectoral Experiences
+                        </h4>
+                        <div class="space-y-4">
+                            
+                            <!-- Experience 1: Pastry -->
+                            <div class="bg-white/50 dark:bg-gray-800/50 p-4 rounded-xl border border-gray-200 dark:border-gray-700 hover:border-orange-500/50 transition-all duration-300 group">
+                                <div class="flex items-start gap-4">
+                                    <div class="w-12 h-12 rounded-lg bg-orange-100 dark:bg-orange-900/30 flex items-center justify-center flex-shrink-0 text-orange-500 group-hover:scale-110 transition-transform">
+                                        <i class="fas fa-birthday-cake text-xl"></i>
+                                    </div>
+                                    <div>
+                                        <h5 class="font-bold text-gray-900 dark:text-white text-lg">Pastry & Food Industry</h5>
+                                        <span class="text-xs font-semibold text-orange-500 bg-orange-100 dark:bg-orange-900/30 px-2 py-0.5 rounded mb-2 inline-block">2 Years Experience</span>
+                                        <p class="text-sm text-gray-600 dark:text-gray-400 leading-relaxed">
+                                            During my 2 years in the food industry, I gained experience in a wide range of areas from production processes to customer satisfaction. This process taught me <strong>disciplined work, time management, and attention to detail</strong>. Producing with patience has become my biggest helper while debugging in my coding life.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Experience 2: Interior Decoration -->
+                            <div class="bg-white/50 dark:bg-gray-800/50 p-4 rounded-xl border border-gray-200 dark:border-gray-700 hover:border-purple-500/50 transition-all duration-300 group">
+                                <div class="flex items-start gap-4">
+                                    <div class="w-12 h-12 rounded-lg bg-purple-100 dark:bg-purple-900/30 flex items-center justify-center flex-shrink-0 text-purple-500 group-hover:scale-110 transition-transform">
+                                        <i class="fas fa-paint-roller text-xl"></i>
+                                    </div>
+                                    <div>
+                                        <h5 class="font-bold text-gray-900 dark:text-white text-lg">Interior Decoration & Design</h5>
+                                        <span class="text-xs font-semibold text-purple-500 bg-purple-100 dark:bg-purple-900/30 px-2 py-0.5 rounded mb-2 inline-block">1 Year Experience</span>
+                                        <p class="text-sm text-gray-600 dark:text-gray-400 leading-relaxed">
+                                            My experience in interior decoration allowed me to develop my aesthetic perspective and visual intelligence. The competence I gained in <strong>spatial perception, color harmony, and producing practical solutions</strong> contributes directly to designing user-friendly and stylish interfaces in my web design work today.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Experience 3: Electric -->
+                            <div class="bg-white/50 dark:bg-gray-800/50 p-4 rounded-xl border border-gray-200 dark:border-gray-700 hover:border-yellow-500/50 transition-all duration-300 group">
+                                <div class="flex items-start gap-4">
+                                    <div class="w-12 h-12 rounded-lg bg-yellow-100 dark:bg-yellow-900/30 flex items-center justify-center flex-shrink-0 text-yellow-500 group-hover:scale-110 transition-transform">
+                                        <i class="fas fa-bolt text-xl"></i>
+                                    </div>
+                                    <div>
+                                        <h5 class="font-bold text-gray-900 dark:text-white text-lg">Electrical & Technical Infrastructure</h5>
+                                        <span class="text-xs font-semibold text-yellow-500 bg-yellow-100 dark:bg-yellow-900/30 px-2 py-0.5 rounded mb-2 inline-block">2 Years Experience</span>
+                                        <p class="text-sm text-gray-600 dark:text-gray-400 leading-relaxed">
+                                            My time working in the electrical sector carried my <strong>technical problem-solving skills and analytical thinking ability</strong> to the peak. Understanding the logic of complex circuits and working with a safety focus provided me with a solid foundation for building software algorithms and understanding system architectures today.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                 </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white/80 dark:bg-black/90 backdrop-blur-md border-t border-gray-200 dark:border-primary/20 mt-auto w-full relative z-40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- About -->
+                <div class="space-y-4">
+                    <div class="flex items-center gap-2">
+                        <span class="text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-primary to-secondary">Muhammet Yusuf</span>
+                    </div>
+                    <p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed">
+                        I am a developer who designs user-friendly and aesthetic digital experiences with modern web technologies. I aim to produce innovative solutions in my projects.
+                    </p>
+                    <div class="flex space-x-4 pt-2">
+                        <a href="https://github.com/muhammetysfyldrm-oss" class="text-gray-500 hover:text-primary transition-colors" aria-label="Github"><i class="fab fa-github text-xl"></i></a>
+                        <a href="https://www.linkedin.com/in/muhammet-yusuf-yildirim" class="text-gray-500 hover:text-secondary transition-colors" aria-label="LinkedIn"><i class="fab fa-linkedin text-xl"></i></a>
+                        <a href="https://www.instagram.com/mamiiyldrm06" class="text-gray-500 hover:text-pink-500 transition-colors" aria-label="Instagram"><i class="fab fa-instagram text-xl"></i></a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-lg font-semibold text-gray-900 dark:text-white mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index-en.html" class="text-gray-600 dark:text-gray-400 hover:text-primary dark:hover:text-primary transition-colors text-sm">Home</a></li>
+                        <li><a href="hakkimda-en.html" class="text-gray-600 dark:text-gray-400 hover:text-primary dark:hover:text-primary transition-colors text-sm">About</a></li>
+                        <li><a href="egitim-en.html" class="text-gray-600 dark:text-gray-400 hover:text-primary dark:hover:text-primary transition-colors text-sm">Education</a></li>
+                        <li><a href="iletisim-en.html" class="text-gray-600 dark:text-gray-400 hover:text-primary dark:hover:text-primary transition-colors text-sm">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div>
+                    <h4 class="text-lg font-semibold text-gray-900 dark:text-white mb-4">Contact</h4>
+                    <ul class="space-y-3">
+                        <li class="flex items-start gap-3 text-gray-600 dark:text-gray-400 text-sm">
+                            <i class="fas fa-map-marker-alt mt-1 text-primary"></i>
+                            <span>Ankara, Turkey</span>
+                        </li>
+                        <li class="flex items-center gap-3 text-gray-600 dark:text-gray-400 text-sm">
+                            <i class="fas fa-envelope text-primary"></i>
+                            <a href="mailto:muhammettyld@gmail.com" class="hover:text-white transition-colors">muhammettyld@gmail.com</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="border-t border-gray-200 dark:border-white/10 mt-10 pt-6 text-center">
+                <p class="text-sm text-gray-500 dark:text-gray-500">
+                    &copy; <span id="footer-year"></span> Muhammet Yusuf Yıldırım. All Rights Reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Chatbox -->
+    <div class="fixed bottom-6 right-6 z-50">
+        <button id="chat-toggle-btn" class="w-16 h-16 rounded-full bg-primary text-dark flex items-center justify-center shadow-[0_0_20px_rgba(57,255,20,0.6)] hover:scale-110 hover:shadow-[0_0_30px_rgba(57,255,20,0.8)] transition-all duration-300 animate-bounce-slow relative group" aria-label="Open Chat">
+            <i class="fas fa-comment-dots text-3xl"></i>
+            <span class="absolute top-0 right-0 w-4 h-4 bg-red-500 rounded-full border-2 border-dark animate-pulse"></span>
+        </button>
+    </div>
+
+    <!-- Chat Window -->
+    <div id="chat-window" class="fixed bottom-24 right-6 w-[90vw] md:w-80 h-96 bg-white/95 dark:bg-dark/95 backdrop-blur-xl border border-gray-200 dark:border-primary/30 rounded-2xl shadow-2xl z-50 flex flex-col chat-enter origin-bottom-right transition-colors duration-300">
+        <div class="h-14 bg-gradient-to-r from-primary/10 to-secondary/10 dark:from-primary/20 dark:to-secondary/20 border-b border-gray-200 dark:border-primary/20 flex items-center justify-between px-4 rounded-t-2xl">
+            <div class="flex items-center space-x-3">
+                <div class="w-8 h-8 rounded-full bg-primary/20 border border-primary/50 flex items-center justify-center">
+                    <i class="fas fa-robot text-primary text-sm"></i>
+                </div>
+                <div>
+                    <h3 class="text-sm font-bold text-gray-900 dark:text-white">Muhammet Yusuf</h3>
+                    <p class="text-[10px] text-primary flex items-center gap-1"><span class="w-1.5 h-1.5 bg-primary rounded-full animate-pulse"></span> Online</p>
+                </div>
+            </div>
+            <button id="chat-close-btn" class="text-gray-500 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors" aria-label="Close Chat">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div id="chat-messages" class="flex-1 p-4 overflow-y-auto space-y-4">
+            <div class="flex justify-start">
+                <div class="message-bubble bg-gray-100 text-gray-800 dark:bg-gray-800 dark:text-gray-200 border border-gray-200 dark:border-gray-700">
+                    Hello! 👋 I'm Muhammet Yusuf. You are on the About page, what are you curious about my background?
+                </div>
+            </div>
+        </div>
+        <div class="p-3 border-t border-gray-200 dark:border-primary/20 bg-gray-50 dark:bg-black/20 rounded-b-2xl">
+            <div class="flex items-center gap-2">
+                <input type="text" id="chat-input" placeholder="Type a message..." class="w-full bg-white dark:bg-gray-900/50 border border-gray-300 dark:border-gray-700 text-gray-900 dark:text-white text-sm rounded-full px-4 py-2 focus:outline-none focus:border-primary/50 focus:shadow-[0_0_10px_rgba(57,255,20,0.2)] transition-all">
+                <button id="chat-send-btn" class="w-9 h-9 rounded-full bg-primary text-dark flex items-center justify-center hover:bg-white transition-colors" aria-label="Send">
+                    <i class="fas fa-paper-plane text-sm"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Footer Year Update
+        const footerYear = document.getElementById('footer-year');
+        if (footerYear) {
+            footerYear.textContent = new Date().getFullYear();
+        }
+
+        function toggleMobileMenu() {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        }
+
+        // Age Calculation Function
+        function calculateAge(birthDate) {
+            const birth = new Date(birthDate);
+            const today = new Date();
+            let age = today.getFullYear() - birth.getFullYear();
+            const m = today.getMonth() - birth.getMonth();
+            if (m < 0 || (m === 0 && today.getDate() < birth.getDate())) {
+                age--;
+            }
+            return age;
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const chatToggleBtn = document.getElementById('chat-toggle-btn');
+            const chatCloseBtn = document.getElementById('chat-close-btn');
+            const chatWindow = document.getElementById('chat-window');
+            const chatInput = document.getElementById('chat-input');
+            const chatSendBtn = document.getElementById('chat-send-btn');
+            const chatMessages = document.getElementById('chat-messages');
+            
+            // Theme Toggle
+            const themeToggleBtn = document.getElementById('theme-toggle');
+            const mobileThemeToggleBtn = document.getElementById('mobile-theme-toggle');
+            const htmlElement = document.documentElement;
+
+            function toggleTheme() {
+                if (htmlElement.classList.contains('dark')) {
+                    htmlElement.classList.remove('dark');
+                    localStorage.setItem('theme', 'light');
+                } else {
+                    htmlElement.classList.add('dark');
+                    localStorage.setItem('theme', 'dark');
+                }
+            }
+            themeToggleBtn.addEventListener('click', toggleTheme);
+            if(mobileThemeToggleBtn) mobileThemeToggleBtn.addEventListener('click', toggleTheme);
+
+            // Personal Info (Chatbox)
+            const myInfo = {
+                birthDate: '2007-12-28',
+                city: 'Ankara', 
+                skills: 'HTML, CSS, JavaScript and Python',
+                english: 'Intermediate',
+                goal: 'Game Developer',
+                status: 'I am currently looking for an internship and focusing on my studies.',
+                projects: 'I don\'t have a published project yet, but I have great ideas in mind!'
+            };
+            const currentAge = calculateAge(myInfo.birthDate);
+
+            function toggleChat() {
+                chatWindow.classList.toggle('chat-enter');
+                chatWindow.classList.toggle('chat-enter-active');
+            }
+            chatToggleBtn.addEventListener('click', toggleChat);
+            chatCloseBtn.addEventListener('click', toggleChat);
+
+            function getBotResponse(input) {
+                input = input.toLowerCase();
+                if (input.includes('hello') || input.includes('hi')) return "Hello! Welcome, how can I help you?";
+                else if (input.includes('contact')) return "You can reach me via the contact page.";
+                else if (input.includes('age') || input.includes('old') || input.includes('birth')) return `I was born on December 28, 2007, in ${myInfo.city}. I am currently ${currentAge} years old.`;
+                else if (input.includes('from') || input.includes('live')) return `I am from ${myInfo.city}.`;
+                else if (input.includes('language') || input.includes('know') || input.includes('tech')) return `Languages I know: ${myInfo.skills}.`;
+                else if (input.includes('goal') || input.includes('target')) return `My future goal is to become a ${myInfo.goal}. 🎮`;
+                else if (input.includes('job') || input.includes('intern')) return myInfo.status;
+                else if (input.includes('english')) return `My English level: ${myInfo.english}.`;
+                else if (input.includes('project')) return myInfo.projects;
+                else return "I didn't quite catch that, but you can ask me about my goals or skills! 😊";
+            }
+
+            function sendMessage() {
+                const message = chatInput.value.trim();
+                if (message === "") return;
+                addMessage(message, 'user');
+                chatInput.value = '';
+                setTimeout(() => {
+                    const response = getBotResponse(message);
+                    addMessage(response, 'bot');
+                }, 1000);
+            }
+
+            function addMessage(text, sender) {
+                const div = document.createElement('div');
+                div.className = `flex ${sender === 'user' ? 'justify-end' : 'justify-start'}`;
+                const bubble = document.createElement('div');
+                bubble.className = `message-bubble ${sender === 'user' ? 'bg-primary/20 text-primary border border-primary/30 rounded-br-none' : 'bg-gray-100 dark:bg-gray-800 text-gray-800 dark:text-gray-200 border border-gray-200 dark:border-gray-700 rounded-bl-none'}`;
+                bubble.innerText = text;
+                div.appendChild(bubble);
+                chatMessages.appendChild(div);
+                chatMessages.scrollTop = chatMessages.scrollHeight;
+            }
+
+            chatSendBtn.addEventListener('click', sendMessage);
+            chatInput.addEventListener('keypress', (e) => { if (e.key === 'Enter') sendMessage(); });
+        });
+    </script>
+</body>
+</html>
